@@ -3,73 +3,73 @@ DadBasic is an imperative programming language where the basic keywords are repl
 ## Main method
 Every DadBasic program must have a main method. The form is:
 ```
-IT'S SHOWTIME
+FRONT ROWS TAKE AIM!
 [statements]
-YOU HAVE BEEN TERMINATED
+I'LL GO WASH THE DISHES
 ```
 The simplest possible DadBasic program that does nothing
 
 
 ```
-IT'S SHOWTIME
-YOU HAVE BEEN TERMINATED
+FRONT ROWS TAKE AIM!
+I'LL GO WASH THE DISHES
 ```
 
 ## Statements
 
 ### Printing
-The statement `TALK TO THE HAND` is used to print strings or variables.
+The statement `WHAT A DAG` is used to print strings or variables.
 Printing a string
 ```
-TALK TO THE HAND "happy families are all alike"
+WHAT A DAG "happy families are all alike"
 ```
 Printing a variable
 ```
-TALK TO THE HAND myvar
+WHAT A DAG myvar
 ```
 
 ### Declaring variables
 The only variable type in DadBasic is a 16bit signed integer. A value must be given to the variable when it is declared.
 ```
-HEY CHRISTMAS TREE variablename
-YOU SET US UP initialvalue
+HELLO CHRIS MOLLOY SPEAKING variablename
+LOOK AT THIS JOKER initialvalue
 ```
-The "macros" `@I LIED` and `@NO PROBLEMO` correspond to the values 0 and 1
+The "macros" `@NOT REALLY` and `@YES` correspond to the values 0 and 1
 
 Initialising two variables with the values of 0 and 1
 ```
-HEY CHRISTMAS TREE varFalse
-YOU SET US UP @I LIED
-HEY CHRISTMAS TREE varTrue
-YOU SET US UP @NO PROBLEMO
+HELLO CHRIS MOLLOY SPEAKING varFalse
+LOOK AT THIS JOKER @NOT REALLY
+HELLO CHRIS MOLLOY SPEAKING varTrue
+LOOK AT THIS JOKER @YES
 ```
 
 ### Assigning variables
 Variable assignment is done using the pattern
 ```
-GET TO THE CHOPPER myvar
-HERE IS MY INVITATION firstOperand
+WHAT A HARD CASE myvar
+YOU CRACK ME UP firstOperand
 [operations]
-ENOUGH TALK
+I'VE EATEN TOO MUCH
 ```
-The `HERE IS MY INVITATION` sets a value on the top of the stack. The rest of the operations always apply to the current value of the stack which is finally assigned to the `myvar` variable.
+The `YOU CRACK ME UP` sets a value on the top of the stack. The rest of the operations always apply to the current value of the stack which is finally assigned to the `myvar` variable.
 
 #### Arithmetic operations
 Plus
 ```
-GET UP operand
+MUTOR operand
 ```
 Minus
 ```
-GET DOWN operand
+LITTLE RATBAG operand
 ```
 Multiplication
 ```
-YOU'RE FIRED operand
+PARENTAL UNITS operand
 ```
 Division
 ```
-HE HAD TO SPLIT operand
+GET OUT OF HERE operand
 ```
 
 All the arithmetic operations have the same precedence.
@@ -77,11 +77,11 @@ All the arithmetic operations have the same precedence.
 **Example** `a = (4 + b) * 2`
 
 ```
-GET TO THE CHOPPER a
-HERE IS MY INVITATION 4
-GET UP b
-YOU'RE FIRED 2
-ENOUGH TALK
+WHAT A HARD CASE a
+YOU CRACK ME UP 4
+MUTOR b
+PARENTAL UNITS 2
+I'VE EATEN TOO MUCH
 ```
 
 #### Logical operations
@@ -90,36 +90,36 @@ True statements result the value of 1 and false statements the value of 0.
 
 Equal to
 ```
-YOU ARE NOT YOU YOU ARE ME operand
+NOW WHAT DOES THIS REMIND YOU OF operand
 ```
 Greater than
 ```
-LET OFF SOME STEAM BENNET operand
+TASTIER THAN operand
 ```
 Or
 ```
-CONSIDER THAT A DIVORCE operand
+NASE BLASEN operand
 ```
 And
 ```
-KNOCK KNOCK operand
+AND operand
 ```
 
 **Example** `a = (b + 5) > c`
 ```
-GET TO THE CHOPPER a
-HERE IS MY INVITATION b
-GET UP 5
-LET OFF SOME STEAM BENNET c
-ENOUGH TALK
+WHAT A HARD CASE a
+YOU CRACK ME UP b
+MUTOR 5
+TASTIER THAN c
+I'VE EATEN TOO MUCH
 ```
 **Example** `a = (b || c) && d`
 ```
-GET TO THE CHOPPER a
-HERE IS MY INVITATION b
-CONSIDER THAT A DIVORCE c
-KNOCK KNOCK d
-ENOUGH TALK
+WHAT A HARD CASE a
+YOU CRACK ME UP b
+NASE BLASEN c
+AND d
+I'VE EATEN TOO MUCH
 ```
 
 ### Condition statements
@@ -127,18 +127,18 @@ The condition branch is executed if the value is anything other than 0.
 #### If
 `if (value) [statements]`
 ```
-BECAUSE I'M GOING TO SAY PLEASE value
+IMAGINE IF value
 [statements]
-YOU HAVE NO RESPECT FOR LOGIC
+I'M JUST GOING TO HAVE A FIVE MINUTE NAP
 ```
 #### If Else
 `if (value) [statements] else [statements]`
 ```
-BECAUSE I'M GOING TO SAY PLEASE value
+IMAGINE IF value
 [statements]
-BULLSHIT
+OTHERWISE THERE WILL BE A CONSEQUENCE
 [statements]
-YOU HAVE NO RESPECT FOR LOGIC
+I'M JUST GOING TO HAVE A FIVE MINUTE NAP
 ```
 
 **Example**
@@ -147,69 +147,69 @@ if(a) print "a is true"
 else print "a is not true"
 ```
 ```
-BECAUSE I'M GOING TO SAY PLEASE a
-TALK TO THE HAND "a is true"
-BULLSHIT
-TALK TO THE HAND "a is not true"
-YOU HAVE NO RESPECT FOR LOGIC
+IMAGINE IF a
+WHAT A DAG "a is true"
+OTHERWISE THERE WILL BE A CONSEQUENCE
+WHAT A DAG "a is not true"
+I'M JUST GOING TO HAVE A FIVE MINUTE NAP
 ```
 
 **Example** The value of the condition statement must be calculated beforehand
 `if(a > b) print "a is greater than b"`
 ```
-GET TO THE CHOPPER result
-HERE IS MY INVITATION a
-LET OFF SOME STEAM BENNET b
-ENOUGH TALK
-BECAUSE I'M GOING TO SAY PLEASE result
-TALK TO THE HAND "a is greater b"
-YOU HAVE NO RESPECT FOR LOGIC
+WHAT A HARD CASE result
+YOU CRACK ME UP a
+TASTIER THAN b
+I'VE EATEN TOO MUCH
+IMAGINE IF result
+WHAT A DAG "a is greater b"
+I'M JUST GOING TO HAVE A FIVE MINUTE NAP
 ```
 #### While
 ```
-STICK AROUND value
+WHILE value
 [statements]
-CHILL
+JUST ONE MORE GAME OF CIV
 ```
 **Example** A full program printing numbers 1-10
 ```
-IT'S SHOWTIME
-HEY CHRISTMAS TREE isLessThan10
-YOU SET US UP @NO PROBLEMO
-HEY CHRISTMAS TREE n
-YOU SET US UP 0
-STICK AROUND isLessThan10
-GET TO THE CHOPPER n
-HERE IS MY INVITATION n
-GET UP 1
-ENOUGH TALK
-TALK TO THE HAND n
-GET TO THE CHOPPER isLessThan10
-HERE IS MY INVITATION 10
-LET OFF SOME STEAM BENNET n
-ENOUGH TALK
-CHILL
-YOU HAVE BEEN TERMINATED
+FRONT ROWS TAKE AIM!
+HELLO CHRIS MOLLOY SPEAKING isLessThan10
+LOOK AT THIS JOKER @YES
+HELLO CHRIS MOLLOY SPEAKING n
+LOOK AT THIS JOKER 0
+WHILE isLessThan10
+WHAT A HARD CASE n
+YOU CRACK ME UP n
+MUTOR 1
+I'VE EATEN TOO MUCH
+WHAT A DAG n
+WHAT A HARD CASE isLessThan10
+YOU CRACK ME UP 10
+TASTIER THAN n
+I'VE EATEN TOO MUCH
+JUST ONE MORE GAME OF CIV
+I'LL GO WASH THE DISHES
 ```
 
 ## Methods
-Methods must be defined outside the main method. The method arguments are defined with `I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg`. The one-liner must be added for each argument separately. `GIVE THESE PEOPLE AIR` at the end of the "method declaration" indicates the method is non-void. `I'LL BE BACK` is the keyword for RETURN and it can take an operand depending whether the method is void or not.
+Methods must be defined outside the main method. The method arguments are defined with `I DIDN'T CATCH THAT arg`. The one-liner must be added for each argument separately. `RIGHTO` at the end of the "method declaration" indicates the method is non-void. `HERE YOU GO` is the keyword for RETURN and it can take an operand depending whether the method is void or not.
 
 A void method
 ```
-LISTEN TO ME VERY CAREFULLY methodName
+CONSTRUCTION STARTED methodName
 [Statements]
-HASTA LA VISTA, BABY
+I'M STUFFED
 ```
 
 A non-void method that takes two parameters
 ```
-LISTEN TO ME VERY CAREFULLY methodName
-I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg1
-I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg2
-GIVE THESE PEOPLE AIR
+CONSTRUCTION STARTED methodName
+I DIDN'T CATCH THAT arg1
+I DIDN'T CATCH THAT arg2
+RIGHTO
 [Statements]
-HASTA LA VISTA, BABY
+I'M STUFFED
 ```
 
 ## Feature examples
@@ -217,81 +217,81 @@ More examples can be found from the [test package] (http://github.com/whamtet/Da
 
 ### Printing squares from 1 to 10
 ```
-IT'S SHOWTIME
-HEY CHRISTMAS TREE limit
-YOU SET US UP 10
-HEY CHRISTMAS TREE index
-YOU SET US UP 1
-HEY CHRISTMAS TREE squared
-YOU SET US UP 1
-HEY CHRISTMAS TREE loop
-YOU SET US UP @NO PROBLEMO
-STICK AROUND loop
-GET TO THE CHOPPER squared
-HERE IS MY INVITATION index
-YOU'RE FIRED index
-ENOUGH TALK
-TALK TO THE HAND squared
-GET TO THE CHOPPER loop
-HERE IS MY INVITATION limit
-LET OFF SOME STEAM BENNET index
-ENOUGH TALK
-GET TO THE CHOPPER index
-HERE IS MY INVITATION index
-GET UP 1
-ENOUGH TALK
-CHILL
-YOU HAVE BEEN TERMINATED
+FRONT ROWS TAKE AIM!
+HELLO CHRIS MOLLOY SPEAKING limit
+LOOK AT THIS JOKER 10
+HELLO CHRIS MOLLOY SPEAKING index
+LOOK AT THIS JOKER 1
+HELLO CHRIS MOLLOY SPEAKING squared
+LOOK AT THIS JOKER 1
+HELLO CHRIS MOLLOY SPEAKING loop
+LOOK AT THIS JOKER @YES
+WHILE loop
+WHAT A HARD CASE squared
+YOU CRACK ME UP index
+PARENTAL UNITS index
+I'VE EATEN TOO MUCH
+WHAT A DAG squared
+WHAT A HARD CASE loop
+YOU CRACK ME UP limit
+TASTIER THAN index
+I'VE EATEN TOO MUCH
+WHAT A HARD CASE index
+YOU CRACK ME UP index
+MUTOR 1
+I'VE EATEN TOO MUCH
+JUST ONE MORE GAME OF CIV
+I'LL GO WASH THE DISHES
 ```
 ### Declaring a modulo function and using it from the main method
 ```
-IT'S SHOWTIME
-HEY CHRISTMAS TREE result1
-YOU SET US UP 0
-HEY CHRISTMAS TREE result2
-YOU SET US UP 0
-HEY CHRISTMAS TREE result3
-YOU SET US UP 0
-HEY CHRISTMAS TREE result4
-YOU SET US UP 0
-GET YOUR ASS TO MARS result1
-DO IT NOW modulo 9 4
-TALK TO THE HAND result1
-GET YOUR ASS TO MARS result2
-DO IT NOW modulo 4795 87
-TALK TO THE HAND result2
-GET YOUR ASS TO MARS result3
-DO IT NOW modulo 3978 221
-TALK TO THE HAND result3
-GET YOUR ASS TO MARS result4
-DO IT NOW modulo 5559 345
-TALK TO THE HAND result4
-YOU HAVE BEEN TERMINATED
+FRONT ROWS TAKE AIM!
+HELLO CHRIS MOLLOY SPEAKING result1
+LOOK AT THIS JOKER 0
+HELLO CHRIS MOLLOY SPEAKING result2
+LOOK AT THIS JOKER 0
+HELLO CHRIS MOLLOY SPEAKING result3
+LOOK AT THIS JOKER 0
+HELLO CHRIS MOLLOY SPEAKING result4
+LOOK AT THIS JOKER 0
+KIDS LOOK OUT THE WINDOW result1
+PASS ME THE VEGETABLE MATTER modulo 9 4
+WHAT A DAG result1
+KIDS LOOK OUT THE WINDOW result2
+PASS ME THE VEGETABLE MATTER modulo 4795 87
+WHAT A DAG result2
+KIDS LOOK OUT THE WINDOW result3
+PASS ME THE VEGETABLE MATTER modulo 3978 221
+WHAT A DAG result3
+KIDS LOOK OUT THE WINDOW result4
+PASS ME THE VEGETABLE MATTER modulo 5559 345
+WHAT A DAG result4
+I'LL GO WASH THE DISHES
 
-LISTEN TO ME VERY CAREFULLY modulo
-I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE dividend
-I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE divisor
-GIVE THESE PEOPLE AIR
-HEY CHRISTMAS TREE quotient
-YOU SET US UP 0
-HEY CHRISTMAS TREE remainder
-YOU SET US UP 0
-HEY CHRISTMAS TREE product
-YOU SET US UP 0
-GET TO THE CHOPPER quotient
-HERE IS MY INVITATION dividend
-HE HAD TO SPLIT divisor
-ENOUGH TALK
-GET TO THE CHOPPER product
-HERE IS MY INVITATION divisor
-YOU'RE FIRED quotient
-ENOUGH TALK
-GET TO THE CHOPPER remainder
-HERE IS MY INVITATION dividend
-GET DOWN product
-ENOUGH TALK
-I'LL BE BACK remainder
-HASTA LA VISTA, BABY
+CONSTRUCTION STARTED modulo
+I DIDN'T CATCH THAT dividend
+I DIDN'T CATCH THAT divisor
+RIGHTO
+HELLO CHRIS MOLLOY SPEAKING quotient
+LOOK AT THIS JOKER 0
+HELLO CHRIS MOLLOY SPEAKING remainder
+LOOK AT THIS JOKER 0
+HELLO CHRIS MOLLOY SPEAKING product
+LOOK AT THIS JOKER 0
+WHAT A HARD CASE quotient
+YOU CRACK ME UP dividend
+GET OUT OF HERE divisor
+I'VE EATEN TOO MUCH
+WHAT A HARD CASE product
+YOU CRACK ME UP divisor
+PARENTAL UNITS quotient
+I'VE EATEN TOO MUCH
+WHAT A HARD CASE remainder
+YOU CRACK ME UP dividend
+LITTLE RATBAG product
+I'VE EATEN TOO MUCH
+HERE YOU GO remainder
+I'M STUFFED
 ```
 
 ### FizzBuzz Implementation
